@@ -1,0 +1,5 @@
+event_id,order_id,work_order_id,batch_id,line_id,process_stage,defect_type,defect_count,confidence_avg,quality_status,quality_risk_level,rework_count,inspection_time,risk_reason
+QLT-001,ORD-20260601-001,WO-20260601-001,REAL_BATCH_20260607_A,L01,inspection,Short,3,0.3345,reviewed,high,2,2026-06-07 10:05:00,short_cluster
+QLT-002,ORD-20260601-002,WO-20260601-002,REAL_BATCH_20260608_B,L02,drilling,Mouse bite,4,0.6205,reviewed,high,1,2026-06-08 10:03:00,drilling_deviation
+QLT-003,ORD-20260602-003,WO-20260602-003,REAL_BATCH_20260609_C,L03,etching,Spurious copper,3,0.4764,reviewed,high,3,2026-06-09 10:04:00,etching_drift
+QLT-004,ORD-20260603-004,WO-20260603-004,REAL_BATCH_20260610_D,L01,final_check,Open,1,0.3458,closed,low,0,2026-06-10 10:01:00,none

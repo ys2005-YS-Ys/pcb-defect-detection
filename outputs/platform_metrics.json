@@ -1,0 +1,34 @@
+{
+  "total_images": 16,
+  "total_defects": 48,
+  "average_defect_rate": 3.0,
+  "average_confidence": 0.3818,
+  "manual_review_minutes": 75,
+  "ai_review_minutes": 40,
+  "efficiency_gain_ratio": 0.4667,
+  "warning_counts": {
+    "high": 3,
+    "low": 1
+  },
+  "risk_counts": {
+    "high": 3,
+    "low": 1
+  },
+  "top_defect_type": "Short",
+  "order_count": 4,
+  "batch_count": 4,
+  "line_count": 3,
+  "high_risk_orders_active": [
+    "ORD-20260607-01",
+    "ORD-20260608-02",
+    "ORD-20260609-03"
+  ],
+  "algorithm_metrics": {
+    "mAP_50": "pending_dataset_validation",
+    "mAP_50_95": "pending_dataset_validation",
+    "precision": "pending_dataset_validation",
+    "recall": "pending_dataset_validation",
+    "f1_score": "pending_dataset_validation",
+    "inference_time_ms_avg": 184.2
+  }
+}

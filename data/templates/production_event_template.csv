@@ -1,0 +1,5 @@
+event_id,order_id,work_order_id,line_id,process_stage,planned_output,actual_output,completion_rate,planned_finish_time,actual_finish_time,production_status,production_risk_level,rework_count,risk_reason
+PRD-001,ORD-20260601-001,WO-20260601-001,L01,etching,1200,840,0.70,2026-06-02 18:00:00,2026-06-03 08:00:00,delayed,medium,1,material_delay_impact
+PRD-002,ORD-20260601-002,WO-20260601-002,L02,drilling,800,760,0.95,2026-06-02 16:00:00,2026-06-02 19:00:00,rework,medium,2,drilling_offset
+PRD-003,ORD-20260602-003,WO-20260602-003,L03,inspection,600,540,0.90,2026-06-03 15:00:00,2026-06-03 19:00:00,quality_hold,high,3,quality_hold
+PRD-004,ORD-20260603-004,WO-20260603-004,L01,packaging,500,500,1.00,2026-06-04 16:00:00,2026-06-04 15:30:00,completed,low,0,none

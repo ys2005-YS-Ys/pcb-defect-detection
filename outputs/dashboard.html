@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>PCB缺陷检测与质量风险预警看板</title>
+  <style>
+    body { margin: 0; padding: 32px; font-family: "Microsoft YaHei", sans-serif; background: linear-gradient(135deg, #f0f4f8, #d9e2ec); color: #1a202c; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+    .card, .panel { background: #fff; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.06); }
+    .card { padding: 20px 24px; }
+    .label { color: #718096; font-size: 14px; margin-bottom: 8px; }
+    .value { font-size: 28px; font-weight: 700; color: #2b6cb0; }
+    .panel { padding: 20px 24px; margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e2e8f0; }
+    th { color: #4a5568; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>PCB缺陷检测与质量风险预警看板</h1>
+  <section class="grid"><div class='card'><div class='label'>覆盖订单</div><div class='value'>4 个</div></div><div class='card'><div class='label'>覆盖批次</div><div class='value'>4 个</div></div><div class='card'><div class='label'>覆盖产线</div><div class='value'>3 条</div></div><div class='card'><div class='label'>AI复核效率提升</div><div class='value'>46.7%</div></div></section>
+  <section class="panel">
+    <h2>缺陷类别分布</h2>
+    <table><thead><tr><th>缺陷类型</th><th>数量</th><th>占比</th></tr></thead><tbody><tr><td>Short</td><td>12</td><td>25.0%</td></tr><tr><td>Mouse bite</td><td>11</td><td>22.9%</td></tr><tr><td>Spurious copper</td><td>10</td><td>20.8%</td></tr><tr><td>Missing hole</td><td>8</td><td>16.7%</td></tr><tr><td>Open</td><td>7</td><td>14.6%</td></tr></tbody></table>
+  </section>
+  <section class="panel">
+    <h2>预警与严重等级</h2>
+    <table><thead><tr><th>预警等级</th><th>订单数</th></tr></thead><tbody><tr><td>high</td><td>3</td></tr><tr><td>low</td><td>1</td></tr></tbody></table>
+    <table style="margin-top:16px;"><thead><tr><th>严重等级</th><th>记录数</th></tr></thead><tbody><tr><td>low</td><td>12</td></tr><tr><td>high</td><td>8</td></tr><tr><td>medium</td><td>7</td></tr></tbody></table>
+  </section>
+</body>
+</html>

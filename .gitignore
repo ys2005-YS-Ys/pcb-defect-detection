@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 模型权重文件（太大，建议用 Git LFS 或单独下载）
+# models/*.pt
+
+# 输出文件
+outputs/predict/
+outputs/real_pcb_predict/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

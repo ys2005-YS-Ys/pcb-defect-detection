@@ -1,0 +1,5 @@
+event_id,order_id,material_code,material_name,required_qty,available_qty,shortage_qty,supplier_name,expected_arrival_time,actual_arrival_time,material_status,material_risk_level,risk_reason
+MAT-001,ORD-20260601-001,MAT-RES-01,高频电阻,1200,900,300,华芯供应,2026-06-01 18:00:00,2026-06-02 09:00:00,shortage,high,supplier_delay
+MAT-002,ORD-20260601-002,MAT-COP-02,覆铜板,800,800,0,鹏达材料,2026-06-01 12:00:00,2026-06-01 11:50:00,ready,low,none
+MAT-003,ORD-20260602-003,MAT-HOLE-03,钻孔刀具,600,600,0,杰科工具,2026-06-02 08:30:00,2026-06-02 08:40:00,ready,medium,arrival_fluctuation
+MAT-004,ORD-20260603-004,MAT-FLM-04,阻焊膜,500,500,0,华彩材料,2026-06-03 10:00:00,2026-06-03 09:45:00,ready,low,none

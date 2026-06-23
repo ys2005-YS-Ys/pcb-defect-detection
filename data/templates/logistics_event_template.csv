@@ -1,0 +1,5 @@
+event_id,order_id,shipment_id,warehouse_name,carrier_name,planned_ship_time,actual_ship_time,planned_arrival_time,actual_arrival_time,logistics_status,logistics_risk_level,transport_exception,risk_reason
+LOG-001,ORD-20260601-001,SHP-20260604-001,华东一号仓,顺丰重货,2026-06-03 20:00:00,,2026-06-04 12:00:00,,pending,medium,none,waiting_for_material_completion
+LOG-002,ORD-20260601-002,SHP-20260603-002,华南二号仓,京东物流,2026-06-02 21:00:00,2026-06-03 00:30:00,2026-06-03 18:00:00,,in_transit,medium,late_departure,production_rework_delay
+LOG-003,ORD-20260602-003,SHP-20260603-003,华中三号仓,德邦快运,2026-06-03 18:00:00,,2026-06-03 22:00:00,,blocked,high,shipment_not_released,quality_hold
+LOG-004,ORD-20260603-004,SHP-20260605-004,华东一号仓,顺丰标快,2026-06-04 18:00:00,2026-06-04 17:40:00,2026-06-05 18:00:00,2026-06-05 15:20:00,delivered,low,none,none

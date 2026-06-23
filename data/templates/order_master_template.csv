@@ -1,0 +1,5 @@
+order_id,customer_id,customer_name,customer_level,product_code,product_name,order_qty,order_amount,order_priority,order_create_time,planned_start_time,planned_finish_time,planned_delivery_time,current_node,delivery_status,fulfillment_progress,delay_risk_level,overall_risk_level,risk_reason
+ORD-20260601-001,CUS-001,华东智造,A,PCB-A1,控制板A1,1200,186000,urgent,2026-06-01 08:00:00,2026-06-01 10:00:00,2026-06-03 18:00:00,2026-06-04 12:00:00,material_ready,in_progress,0.25,medium,high,material_shortage
+ORD-20260601-002,CUS-002,深南电子,B,PCB-B2,驱动板B2,800,98000,high,2026-06-01 09:10:00,2026-06-01 13:00:00,2026-06-02 20:00:00,2026-06-03 18:00:00,production,in_progress,0.55,medium,medium,drilling_rework
+ORD-20260602-003,CUS-003,华创通信,S,PCB-C3,通信板C3,600,162000,critical,2026-06-02 07:40:00,2026-06-02 09:00:00,2026-06-03 15:00:00,2026-06-03 22:00:00,quality_hold,at_risk,0.72,high,high,quality_hold_and_logistics_pressure
+ORD-20260603-004,CUS-004,远景自动化,A,PCB-D4,传感板D4,500,73000,medium,2026-06-03 08:30:00,2026-06-03 11:00:00,2026-06-04 16:00:00,2026-06-05 18:00:00,delivered,completed,1.0,low,low,none

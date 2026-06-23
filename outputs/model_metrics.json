@@ -1,0 +1,35 @@
+{
+  "model_path": "C:\\Users\\23820\\Desktop\\新建文件夹\\挑战杯\\ultralytics-main\\challenge_demo\\models\\yolo11n_model_copper_track.pt",
+  "image_size": 960,
+  "device": "cpu",
+  "validation_status": "dataset_missing",
+  "mAP_50": "pending_dataset_validation",
+  "mAP_50_95": "pending_dataset_validation",
+  "precision": "pending_dataset_validation",
+  "recall": "pending_dataset_validation",
+  "f1_score": "pending_dataset_validation",
+  "benchmark_status": "completed",
+  "inference_time_ms_avg": 184.2,
+  "inference_time_ms_min": 172.43,
+  "inference_time_ms_max": 204.42,
+  "benchmark_images": 4,
+  "benchmark_runs_per_image": 50,
+  "real_inference_metrics": {
+    "total_images": 4,
+    "total_detection_rows": 27,
+    "total_defects_detected": 48,
+    "average_confidence": 0.3821,
+    "defect_distribution": {
+      "Open": 7,
+      "Spurious copper": 10,
+      "Mouse bite": 11,
+      "Short": 12,
+      "Missing hole": 8
+    },
+    "severity_distribution": {
+      "medium": 7,
+      "low": 12,
+      "high": 8
+    }
+  }
+}

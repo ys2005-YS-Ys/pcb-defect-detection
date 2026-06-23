@@ -1,0 +1,5 @@
+order_id,customer_name,customer_level,product_type,order_quantity,order_priority,order_date,planned_start,planned_finish,planned_delivery,current_node,overall_status,delay_risk_level,material_risk,production_risk,quality_risk,logistics_risk,estimated_delivery,actual_delivery
+ORD-20260607-01,华星电子,A,pcb,5000,urgent,2026-06-01 09:00,2026-06-07 08:00,2026-06-07 20:00,2026-06-08 08:00,quality_inspection,at_risk,high,normal,normal,high,normal,2026-06-08 12:00,
+ORD-20260608-02,迅达科技,B,pcb,3000,high,2026-06-02 10:00,2026-06-08 07:30,2026-06-08 18:00,2026-06-09 12:00,production,at_risk,high,shortage,rework,normal,normal,2026-06-10 08:00,
+ORD-20260609-03,中芯微电子,S,pcb,8000,critical,2026-06-03 08:30,2026-06-09 06:30,2026-06-09 16:00,2026-06-09 22:00,production,delayed,critical,shortage,rework,high,delay,2026-06-11 10:00,
+ORD-20260610-04,华星电子,A,pcb,2000,medium,2026-06-04 14:00,2026-06-10 09:00,2026-06-10 18:30,2026-06-11 18:00,completed,completed,low,normal,normal,normal,normal,2026-06-11 16:00,2026-06-11 16:00

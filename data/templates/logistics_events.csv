@@ -1,0 +1,5 @@
+event_id,order_id,warehouse_out_time,carrier,tracking_no,estimated_arrival,current_location,status,delay_reason,delay_hours,exception_type
+LOG-001,ORD-20260607-01,,,,,,,,pending,,
+LOG-002,ORD-20260608-02,,,,,,,,pending,,
+LOG-003,ORD-20260609-03,,,,,,,,pending,,
+LOG-004,ORD-20260610-04,2026-06-11 16:00,顺丰速运,SF1234567890,2026-06-12 10:00,上海分拣中心,delivered,none,0,none

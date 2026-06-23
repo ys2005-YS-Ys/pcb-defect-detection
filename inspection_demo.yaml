@@ -1,0 +1,75 @@
+project:
+  name: 基于 Smartbi 的订单全流程透明化管理与履约风险预警平台
+  school: 待填写学校名称
+  team: 待填写团队名称
+  advisor: 待填写指导教师
+  competition: 2026年度中国青年科技创新"揭榜挂帅"擂台赛学生赛道
+  topic: XH-202612
+  direction: 企业运营效率与市场趋势预测
+
+scenario:
+  industry: 企业生产运营与订单履约管理
+  focus: 订单全流程透明化追踪与多维度履约风险预警
+  target: 打通订单-物料-生产-质检-物流全链路数据，构建履约全景看板，实现四类风险事前预警
+  value: 从"事后补救"到"事前预警"，保障订单交付、降低履约风险、提升运营效率
+
+order_fulfillment:
+  nodes:
+    - order_placement    # 下单
+    - material_prep      # 备料
+    - production         # 生产
+    - quality_inspection # 质检（YOLO11 质量感知节点）
+    - warehousing        # 入库
+    - shipping           # 发货
+    - delivery           # 签收
+  risk_types:
+    - delay_risk         # 节点超时预警
+    - material_risk      # 物料缺料预警
+    - production_risk    # 生产进度偏差预警
+    - quality_risk       # 质检异常预警
+    - logistics_risk     # 物流延迟预警
+
+quality_node:  # YOLO 降级为子模块
+  role: quality_perception  # 角色：质量感知节点
+  weights: yolo11n_model_copper_track.pt
+  image_size: 960
+  confidence: 0.25
+  device: cpu
+  defect_classes:
+    - Open
+    - Short
+    - Mouse bite
+    - Spurious copper
+    - Missing hole
+  metrics:
+    mAP_50: 待补充
+    mAP_50_95: 待补充
+    precision: 待补充
+    recall: 待补充
+    f1_score: 待补充
+    inference_time_ms: 待补充
+
+data:
+  sources:
+    - name: 订单履约主表
+      file: data/templates/order_fulfillment_master.csv
+    - name: 物料节点事件表
+      file: data/templates/material_events.csv
+    - name: 生产节点事件表
+      file: data/templates/production_events.csv
+    - name: 质检结果明细表
+      file: outputs/real_detection_results.csv
+    - name: 物流节点事件表
+      file: data/templates/logistics_events.csv
+  real_samples:
+    path: data/samples/real_pcb_samples/
+    count: 5
+    source: pcb-fault-detection 开源项目
+
+report:
+  highlights:
+    - 以订单为主线的全链路数据串联，Smartbi 为核心分析平台
+    - 覆盖5个履约节点（订单/物料/生产/质检/物流）
+    - 四类风险预警体系（延期/缺料/进度偏差/物流延迟）
+    - YOLO11 作为质检环节的质量感知节点，AI辅助复检效率提升46.7%
+    - 打通"数据串联→多维分析→风险预警→辅助决策"完整闭环

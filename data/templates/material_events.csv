@@ -1,0 +1,6 @@
+event_id,order_id,material_id,material_name,required_qty,available_qty,shortage_qty,supplier,order_date,expected_arrival,actual_arrival,status,shortage_risk
+MAT-001,ORD-20260607-01,PCB-SUB-FR4-001,FR4基板,5000,4800,200,鹏鼎控股,2026-06-01,2026-06-06,2026-06-06,ready,low
+MAT-002,ORD-20260608-02,PCB-SUB-FR4-001,FR4基板,3000,1200,1800,鹏鼎控股,2026-06-02,2026-06-08,,shortage,high
+MAT-003,ORD-20260609-03,PCB-SUB-FR4-001,FR4基板,8000,2000,6000,鹏鼎控股,2026-06-03,2026-06-09,,shortage,critical
+MAT-004,ORD-20260609-03,PCB-CU-002,电解铜箔,8000,5000,3000,江西铜业,2026-06-03,2026-06-08,,delayed,high
+MAT-005,ORD-20260610-04,PCB-SUB-FR4-001,FR4基板,2000,2500,0,鹏鼎控股,2026-06-04,2026-06-09,2026-06-09,ready,low

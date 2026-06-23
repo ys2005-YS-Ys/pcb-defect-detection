@@ -1,0 +1,23 @@
+{
+  "total_images": 4,
+  "base_detection_rows": 8,
+  "total_detected_defects": 18,
+  "detections_by_class": {
+    "Open": 2,
+    "Spurious copper": 2,
+    "Mouse bite": 5,
+    "Short": 5,
+    "Missing hole": 4
+  },
+  "average_confidence": 0.4187,
+  "expanded_detection_rows": 27,
+  "order_count": 4,
+  "batch_count": 4,
+  "line_count": 3,
+  "expanded_detected_defects": 48,
+  "scenario_note": "Single set of real PCB inference outputs expanded into multiple order scenarios.",
+  "evidence_boundary": {
+    "real_model_inference": "Defect categories and confidence values come from actual YOLO inference on real PCB sample images.",
+    "order_process_fields": "Order, batch, line, timing, and delay process fields are structured scenario data for business demonstration."
+  }
+}

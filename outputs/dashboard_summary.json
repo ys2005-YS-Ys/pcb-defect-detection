@@ -1,0 +1,27 @@
+{
+  "order_count": 4,
+  "batch_count": 4,
+  "line_count": 3,
+  "total_images": 16,
+  "total_defects": 48,
+  "average_confidence": 0.3821,
+  "manual_review_minutes": 75,
+  "ai_review_minutes": 40,
+  "efficiency_gain_percent": 46.7,
+  "defect_by_type": {
+    "Open": 7,
+    "Spurious copper": 10,
+    "Mouse bite": 11,
+    "Short": 12,
+    "Missing hole": 8
+  },
+  "defect_by_severity": {
+    "medium": 7,
+    "low": 12,
+    "high": 8
+  },
+  "warning_by_level": {
+    "high": 3,
+    "low": 1
+  }
+}
